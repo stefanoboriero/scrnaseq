@@ -7,10 +7,10 @@ process STAR_ALIGN {
     tag "$meta.id"
     label 'process_high'
 
-    conda 'bioconda::star=2.7.10b'
+    conda 'bioconda::star=2.7.11b'
     container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container ?
-        'https://depot.galaxyproject.org/singularity/star:2.7.10b--h9ee0642_0' :
-        'biocontainers/star:2.7.10b--h9ee0642_0' }"
+        'https://depot.galaxyproject.org/singularity/star:2.7.11b--h5ca1c30_8' :
+        'biocontainers/star:2.7.11b--h5ca1c30_8' }"
 
     input:
     //

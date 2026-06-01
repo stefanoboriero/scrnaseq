@@ -12,7 +12,7 @@
                     "scanpy": "1.10.2"
                 },
                 "STAR_ALIGN": {
-                    "star": "2.7.10b"
+                    "star": "2.7.11b"
                 },
                 "STAR_GENOMEGENERATE": {
                     "gawk": "5.1.0",
